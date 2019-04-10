@@ -1,6 +1,3 @@
-Introduction
----
-
 This Wiki provides detailed information about the standalone collation editor. 
 
 Installation and start-up details can be found in the readme file in the main repository.
