@@ -37,7 +37,6 @@ The work you are editing needs to be divided into collatable chunks and each of 
 The JSON structure requires the following keys (if the unit is omitted then the witnesses key is not required)
 
 - **transcription** *[string]* - must match the name of the directory for the witnesses and the \_id value in the metatdata.json file.
-- **transcription_siglum** *[string]* - must match the siglum value in the metadata.json. file (this key will probably be phased out in later releases as it is a duplicate of siglum)
 - **siglum** *[string]* -  must match the siglum value in the metadata.json file.
 - **witnesses** *[array/JSON]* - an array of JSON objects representating the reading/s of the text of this witness in this unit (see the subsection **Structure of Witnesses Data** ).
 
