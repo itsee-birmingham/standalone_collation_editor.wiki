@@ -15,11 +15,11 @@ In this directory each document you want to collate needs its own directory. The
 Each document directory must contain a file called `metadata.json`.
 
 This file must contain a JSON object with the following two keys
-- **_id** *[string]* - must match the name of the directory for the document
+- **id** *[string]* - must match the name of the directory for the document
 -  **siglum** *[string]* - the label to be used for this document in the collation editor interface and any generated apparatus
 
 
-The values can be the same if your data allows this but both keys should still be provided. You can add other keys if they are useful to you for other putposes but the collation editor only requires, and will only use, these two.
+The values can be the same if your data allows this but both keys should still be provided. You can add other keys if they are useful to you for other purposes but the collation editor only requires, and will only use, these two.
 
 ##### metadata.json example
 
