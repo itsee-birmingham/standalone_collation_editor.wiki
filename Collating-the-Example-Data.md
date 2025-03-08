@@ -2,6 +2,6 @@ Currently there is one example available in the collation editor download, it is
 
 ```localhost:8080/collation```
 
-In the text box type 'B04K6V23' and hit run collation.
+In the text box type 'John.6.23' and hit run collation.
 
 This should provide a collation of all Greek minuscule manuscripts of John 6:23.
