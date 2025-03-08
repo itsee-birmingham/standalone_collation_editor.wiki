@@ -25,7 +25,7 @@ The values can be the same if your data allows this but both keys should still b
 
 ```json
 {
-  "_id" : "NT_GRC_01_B04",
+  "id" : "NT_GRC_01_John",
   "siglum" : "01"
 }
 ```
